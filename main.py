@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "The agent burned a thousand tokens sniffing the rubric "
-    "and wrote a victory speech for 3,412th place."
+    "and wrote a victory speech for 3,412th place out of 3,565."
 )
 
 
